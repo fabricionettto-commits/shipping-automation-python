@@ -2,10 +2,6 @@
 
 ## 1. S&OP Capacity Planning BI
 
-Folder:
-
-[projects/sop_capacity_planning_bi](projects/sop_capacity_planning_bi)
-
 Dedicated repository:
 
 [fabricionettto-commits/sop_capacity_planning_bi](https://github.com/fabricionettto-commits/sop_capacity_planning_bi)
@@ -19,4 +15,6 @@ Main strengths demonstrated:
 - Excel-to-HTML executive reporting
 - commercial intelligence
 - operational KPI design
+
+Visual evidence is available in the dedicated repository README through screenshots and generated HTML report links.
 

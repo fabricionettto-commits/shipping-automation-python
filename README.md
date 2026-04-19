@@ -1,46 +1,34 @@
 # Shipping Automation Python
 
-Python automation portfolio for **shipping operations, S&OP, capacity planning, business intelligence, and maritime logistics analytics**.
+Curated index of Python automation projects for **shipping operations, S&OP, capacity planning, business intelligence, and maritime logistics analytics**.
 
-This repository is the general hub for my shipping automation projects. Each folder under `projects/` is a standalone portfolio project with its own data sample, scripts, generated reports, and documentation.
+This repository is intentionally lightweight. It works as a navigation hub so recruiters and managers can quickly open the strongest projects without seeing duplicated source code across multiple repositories.
 
 ## Projects
 
-| Project | Focus | Open |
+| Project | What It Shows | Open |
 | --- | --- | --- |
-| S&OP Capacity Planning BI | Capacity planning, BAPLIE processing, gate-in visibility, commercial intelligence, and HTML reporting | [Open project](projects/sop_capacity_planning_bi) |
+| S&OP Capacity Planning BI | BAPLIE processing, capacity KPIs, gate-in visibility, commercial intelligence, HTML dashboards, and Python automation | [Open dedicated repo](https://github.com/fabricionettto-commits/sop_capacity_planning_bi) |
 
-## Project Philosophy
+## Recommended Reading Path
 
-These projects are built around real business problems in maritime logistics:
+1. Open the dedicated project repo.
+2. Look at the screenshots in the README.
+3. Open the generated HTML reports.
+4. Review the code sample and scripts in `src/`.
 
-- Reduce manual spreadsheet work.
-- Convert raw operational files into decision-ready dashboards.
-- Connect planning, execution, and commercial intelligence.
-- Demonstrate Python automation with clear business value.
+Featured project:
 
-## Featured Project
+[S&OP Capacity Planning BI](https://github.com/fabricionettto-commits/sop_capacity_planning_bi)
 
-### S&OP Capacity Planning BI
+## Why This Hub Exists
 
-Demo vessel: **Good Winter 001**
+The goal is to keep the portfolio clear:
 
-This project transforms a BAPLIE-style Excel file into:
-
-- capacity planning KPIs;
-- gate-in / loaded cargo reports;
-- commercial intelligence views;
-- plan versus actual dashboards;
-- all-ports movement exports;
-- executive HTML reports.
-
-Open it here:
-
-[projects/sop_capacity_planning_bi](projects/sop_capacity_planning_bi)
-
-Related dedicated repository:
-
-[sop_capacity_planning_bi](https://github.com/fabricionettto-commits/sop_capacity_planning_bi)
+- one hub for project navigation;
+- one dedicated repository per serious project;
+- no duplicated source code pretending to be multiple projects;
+- clean links for recruiters and technical reviewers.
 
 ## Disclaimer
 
