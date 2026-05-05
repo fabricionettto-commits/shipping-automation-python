@@ -9,8 +9,8 @@ This repository exists to point recruiters, managers, and technical reviewers to
 | Priority | Project | Decision Value |
 | --- | --- | --- |
 | 1 | [Maritime Operations Intelligence Portfolio](https://github.com/fabricionettto-commits/maritime-portfolio) | Full portfolio: booking control, capacity, shortfall, gate-in, final moves, bayplan, and knowledge hub. |
-| 2 | [Capacity Shortfall Intelligence](https://github.com/fabricionettto-commits/sop_capacity_planning_bi) | Dedicated capacity planning case with Python, dashboards, reports, and sanitized data. |
-| 3 | [Operational Intelligence Architecture](https://github.com/fabricionettto-commits/Obsidian_Cerebro_Operacional) | Architecture for connecting operational files, rules, decisions, and analytical outputs. |
+| 2 | [Capacity Shortfall Intelligence](https://github.com/fabricionettto-commits/capacity-shortfall-intelligence) | Dedicated capacity planning case with Python, dashboards, reports, and sanitized data. |
+| 3 | [Operational Intelligence Architecture](https://github.com/fabricionettto-commits/operational-intelligence-architecture) | Architecture for connecting operational files, rules, decisions, and analytical outputs. |
 
 ## Main Case
 
